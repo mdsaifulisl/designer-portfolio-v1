@@ -1,0 +1,54 @@
+.contact-hero {
+  height: 40vh;
+  background: linear-gradient(rgba(35, 35, 39, 0.85), rgba(124, 124, 129, 0.85)), 
+              url('https://images.unsplash.com/photo-1534536281715-e28d76689b4d?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+}
+
+.contact-icon-box {
+  width: 45px;
+  height: 45px;
+  background-color: var(--bg-alt);
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.contact-form-card {
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.custom-input {
+  border: 2px solid transparent;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background-color: #fff;
+  transition: var(--transition);
+}
+
+.custom-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: none;
+  background-color: #fff;
+}
+
+.map-section {
+  line-height: 0;
+  filter: grayscale(100%) invert(90%) contrast(90%); /* Optional: Stylized Map */
+}
+
+.map-section:hover {
+  filter: none;
+  transition: var(--transition);
+}
+
+@media (max-width: 991px) {
+  .contact-hero {
+    height: 30vh;
+  }
+}

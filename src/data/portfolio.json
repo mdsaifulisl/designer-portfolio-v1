@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Coffee Branding",
+    "category": "Branding",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=2070",
+    "slug": "modern-coffee-branding",
+    "description": "A complete visual identity for an artisanal coffee roastery."
+  },
+  {
+    "id": 2,
+    "title": "Minimalist Watch UI",
+    "category": "UI/UX Design",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999",
+    "slug": "minimalist-watch-ui",
+    "description": "E-commerce interface design for a luxury watch brand."
+  },
+  {
+    "id": 3,
+    "title": "Eco-Friendly Juice Box",
+    "category": "Packaging",
+    "image": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=2030",
+    "slug": "eco-juice-packaging",
+    "description": "Sustainable packaging design using recycled materials."
+  },
+  {
+    "id": 4,
+    "title": "Tech Startup Logo",
+    "category": "Logo Design",
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071",
+    "slug": "tech-startup-logo",
+    "description": "A futuristic logo design for a cloud computing company."
+  }
+]

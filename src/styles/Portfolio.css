@@ -1,0 +1,73 @@
+
+
+/* Filter Button Styling */
+.btn-filter {
+  padding: 10px 24px;
+  border-radius: 50px;
+  border: 1px solid #eee;
+  background: white;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.btn-filter:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-filter.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+  box-shadow: 0 8px 20px rgba(91, 75, 138, 0.3);
+}
+
+/* Portfolio Card Styling */
+.portfolio-card {
+  height: 350px;
+  cursor: pointer;
+}
+
+.project-thumbnail {
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.portfolio-hover-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(15, 15, 17, 0.9) 10%, transparent 100%);
+  display: flex;
+  align-items: flex-end;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.portfolio-card:hover .project-thumbnail {
+  transform: scale(1.1);
+}
+
+.portfolio-card:hover .portfolio-hover-content {
+  opacity: 1;
+}
+
+.view-btn {
+  transform: translateY(20px);
+  transition: transform 0.4s ease;
+}
+
+.portfolio-card:hover .view-btn {
+  transform: translateY(0);
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+  .portfolio-card {
+    height: 300px;
+  }
+}

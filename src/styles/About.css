@@ -1,0 +1,56 @@
+.about-page-wrapper {
+  overflow-x: hidden;
+}
+
+.about-hero {
+  height: 50vh;
+  background: linear-gradient(rgba(15, 15, 17, 0.3), rgba(15, 15, 17, 0.5)), 
+              url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+}
+
+.ls-3 {
+  letter-spacing: 3px;
+}
+
+.about-image-stack {
+  padding-right: 30px;
+  padding-bottom: 30px;
+}
+
+.experience-badge-large {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  transform: translate(10%, 10%);
+  text-align: center;
+  min-width: 140px;
+}
+
+.skill-card {
+  border: 1px solid rgba(0,0,0,0.05);
+  background-color: var(--white);
+  transition: var(--transition);
+}
+
+.skill-card:hover {
+  border-color: var(--primary-color);
+  background-color: var(--bg-alt);
+  transform: translateY(-5px);
+}
+
+@media (max-width: 991px) {
+  .about-hero {
+    height: 40vh;
+  }
+  .about-image-stack {
+    margin-bottom: 40px;
+    padding-right: 0;
+  }
+  .experience-badge-large {
+    transform: translate(0, 0);
+    bottom: 10px;
+    right: 10px;
+  }
+}

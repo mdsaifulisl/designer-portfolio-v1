@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "slug": "logo-design",
+    "title": "Logo Design",
+    "short_desc": "Creating unique and memorable logos that represent your brand's core identity and values.",
+    "full_description": "A logo is the face of your brand. I specialize in creating minimalist yet powerful logos that tell your brand story at a glance. My process ensures that the design is scalable, versatile, and timeless.",
+    "features": [
+      "3 Initial Concepts",
+      "Unlimited Revisions",
+      "Vector Source Files (AI, EPS, SVG)",
+      "Social Media Kit"
+    ],
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=2071"
+  },
+  {
+    "id": 2,
+    "slug": "brand-identity",
+    "title": "Brand Identity",
+    "short_desc": "Developing complete visual guidelines, including color palettes, typography, and brand voice.",
+    "full_description": "Beyond just a logo, I build entire visual universes including typography, color theory, and brand guidelines. I ensure your brand stays consistent across all physical and digital platforms.",
+    "features": [
+      "Brand Style Guide",
+      "Typography Selection",
+      "Color Palette",
+      "Stationary Design (Business Card, Letterhead)"
+    ],
+    "image": "https://images.unsplash.com/photo-1586717791821-3f44a563dc4c?q=80&w=2070"
+  },
+  {
+    "id": 3,
+    "slug": "ui-ux-design",
+    "title": "UI/UX Design",
+    "short_desc": "Designing modern, user-friendly interfaces for mobile apps and websites with a focus on experience.",
+    "full_description": "I create intuitive and aesthetically pleasing digital experiences. From wireframing to high-fidelity prototypes, my focus is on user behavior and seamless navigation to increase conversion rates.",
+    "features": [
+      "Mobile & Desktop UI",
+      "Interactive Prototypes",
+      "User Journey Mapping",
+      "Figma/Adobe XD Files"
+    ],
+    "image": "https://images.unsplash.com/photo-1581291518062-c9a79e7e9f33?q=80&w=2070"
+  },
+  {
+    "id": 4,
+    "slug": "packaging-design",
+    "title": "Packaging Design",
+    "short_desc": "Crafting eye-catching and professional packaging solutions that stand out on the shelves.",
+    "full_description": "Packaging is the first physical touchpoint for your customers. I design functional and visually striking packaging that tells your product's story and drives purchase decisions.",
+    "features": [
+      "Product Box Design",
+      "Label & Sticker Design",
+      "3D Mockups",
+      "Print-ready Die-lines"
+    ],
+    "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=2070"
+  }
+]
